@@ -1,7 +1,7 @@
 name: Calculator CI
 # This file (workflow) runs when push and pull_request
 on:
-  push
+  push:
     branches: [main]
   pull_request:
 
